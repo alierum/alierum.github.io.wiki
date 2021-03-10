@@ -21,7 +21,7 @@ There are 6 stages in the plants growth. _Seedling_, _Sapling_, _Crossbreed_, _M
 
 # Using the XBreeding web application
 
-The web application can be found at: [https://alierum.github.io/](https://alierum.github.io/).
+The web application can be found at: <https://alierum.github.io>.
 
 The version 0.61.1 of XBreeding presents the following user interface.
 
