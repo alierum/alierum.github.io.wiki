@@ -34,7 +34,7 @@ Usually you will be following these steps:
 2. Copy your **Clones** in the box at the right of the screen. I recommend writing them in a text editor, for example notepad, and then copy and paste them in your browser. For clarity you should type one chromosome (6 genes) per line, although they can be all in the same text line.
 If the border of the box turns red, there must be something wrong. You missed a gene or used a character different from G, Y, H, X, or W.
 
-3. Select the desired **Target** or leave all the sliders to 0. Selecting a target will _improve_ the speed of the calculation. Usually you will go for **H=0**, **Y=3**, **G=3**. If the summation were different from 6 or 0, there would be a red frame in the filter box and you would not be able to perform the calculation later.
+3. Select the desired **Target** or leave all the sliders to 0. Selecting a target will _improve_ the speed of the calculation. Usually you will go for **H=0**, **Y=3**, **G=3**. If the summation were different from 6 or 0, the border of the filter box would be red and you would not be able to perform the calculation later.
 
 4. Select in the **Filters** if application will show you results including **X** or **W** genes in case your desired goal cannot be achieved. X can be useful, W not really. Selecting X and/or W will _worsen_ the speed of the calculation.
 
