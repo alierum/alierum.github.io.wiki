@@ -52,9 +52,21 @@ work in progress
 
 ## Example 1
 
+![example1_1](https://user-images.githubusercontent.com/68448089/110825061-ee9cf800-8293-11eb-9d65-0f42a8ad62cf.png)
+
+![example1_2](https://user-images.githubusercontent.com/68448089/110825187-12603e00-8294-11eb-8be4-4862e11c59d8.png)
+
 work in progress
 
 ## Example 2
+
+![example2_1](https://user-images.githubusercontent.com/68448089/110825234-1e4c0000-8294-11eb-9492-3129f22493ec.png)
+
+![example2_2](https://user-images.githubusercontent.com/68448089/110825238-2015c380-8294-11eb-8b3d-dae57440d652.png)
+
+![example2_3](https://user-images.githubusercontent.com/68448089/110825241-21df8700-8294-11eb-89f8-221af489e13d.png)
+
+![example2_4](https://user-images.githubusercontent.com/68448089/110825247-2310b400-8294-11eb-898e-4e648a52f46f.png)
 
 work in progress
 
