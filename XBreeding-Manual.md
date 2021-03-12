@@ -27,7 +27,7 @@ The web application can be found at: <https://alierum.github.io>.
 
 The version 0.61.1 of XBreeding presents the following user interface.
 
-![gui](https://user-images.githubusercontent.com/68448089/111000846-1454fa80-8383-11eb-93ba-b7c99b5aa616.png)
+![Graphical User Interface](https://user-images.githubusercontent.com/68448089/111000846-1454fa80-8383-11eb-93ba-b7c99b5aa616.png)
 
 Usually you will be following these steps: 
 
@@ -48,7 +48,7 @@ Results are ordered according to the desired target, although some results could
 
 # From the app to the planter
 
-Now is time of making the actual crossbreeding experiment, in [RUST](https://rust.facepunch.com/), so watch you six. 
+Now is time of making the actual cross-breed experiment, in [RUST](https://rust.facepunch.com/), so watch you six. 
 
 1. Select a large planter box, be sure that there are enough water on it (at least 4000 ml), and that there is a ceiling light above it (or there is not roof at all, sunlight takes longer because of night time, but it would work).
 2. Plant the four parent clones in each corner. 
@@ -64,44 +64,61 @@ Now is time of making the actual crossbreeding experiment, in [RUST](https://rus
 
 ## Example 1
 
-The simplest example is after copying all the clones in the text box, we select the target **H=0**, **Y=3**, **G=3**, and click on the button **Calculate**.
+The simplest example is after copying all the clones in the text box, we select the target, for example **H=0**, **Y=3**, **G=3**, and click on the button **Calculate**.
 
-![example1_1](https://user-images.githubusercontent.com/68448089/110825061-ee9cf800-8293-11eb-9d65-0f42a8ad62cf.png)
+![Example 1a](https://user-images.githubusercontent.com/68448089/110825061-ee9cf800-8293-11eb-9d65-0f42a8ad62cf.png)
 
 After a while, we obtain the following list of results.
 
-![example1_2](https://user-images.githubusercontent.com/68448089/110825187-12603e00-8294-11eb-8be4-4862e11c59d8.png)
+![Example 1b](https://user-images.githubusercontent.com/68448089/110825187-12603e00-8294-11eb-8be4-4862e11c59d8.png)
 
 Since the first result (**YGGYGY**) corresponds to our desired target (**3 Ys** and **3 Gs**), we have finished with the web application and move on to perform the actual experiment in [RUST](https://rust.facepunch.com/).
 
 We plant the four clones (**1**, **2**, **3**, and **4**) that are the parents shown in the web application and wait until they reach the _Crossbreed_ stage.
 
-![ej1_1](https://user-images.githubusercontent.com/68448089/111000941-39e20400-8383-11eb-908c-c3315643b32d.png)
+![Example 1c](https://user-images.githubusercontent.com/68448089/111000941-39e20400-8383-11eb-908c-c3315643b32d.png)
 
-Now it is time of planting the clone **5** which will be modified once it reaches the _Crossbreed_ stage. After that, its genes should be the same as the result clone calculated by the XBreeding web application.
+Now it is time of planting the clone **5** (any clone) which will be modified once it reaches the _Crossbreed_ stage. After that, its genes should be the same as the result clone calculated by the XBreeding web application.
 
-![ej1_2](https://user-images.githubusercontent.com/68448089/111000943-3a7a9a80-8383-11eb-8749-041803e152ce.png)
+![Example 1d](https://user-images.githubusercontent.com/68448089/111000943-3a7a9a80-8383-11eb-8749-041803e152ce.png)
 
 ## Example 2
 
-![example2_1](https://user-images.githubusercontent.com/68448089/110825234-1e4c0000-8294-11eb-9492-3129f22493ec.png)
+This second example is a little more complicated. First, we proceed as in [Example 1](#Example-1), copying all the clones in the text box, selecting the target **H=0**, **Y=3**, **G=3**, and clicking on the button **Calculate**.
 
-![example2_2](https://user-images.githubusercontent.com/68448089/110825238-2015c380-8294-11eb-8b3d-dae57440d652.png)
+![Example 2a](https://user-images.githubusercontent.com/68448089/110825234-1e4c0000-8294-11eb-9492-3129f22493ec.png)
 
-![example2_3](https://user-images.githubusercontent.com/68448089/110825241-21df8700-8294-11eb-89f8-221af489e13d.png)
+After a while, we obtain the following list of results. In this case, although we have improved the parents and our result is **YGGYGH**, we still need to change the last gene to a **Y**.
 
-![example2_4](https://user-images.githubusercontent.com/68448089/110825247-2310b400-8294-11eb-898e-4e648a52f46f.png)
+![Example 2b](https://user-images.githubusercontent.com/68448089/110825238-2015c380-8294-11eb-8b3d-dae57440d652.png)
 
-![ej2_1](https://user-images.githubusercontent.com/68448089/111000978-4b2b1080-8383-11eb-8538-3ecfcea702fc.png)
+So, what we do is selecting the first result by clicking on it with the mouse (touching it if you are in a tactile device), and clicking on the button **Next Crop**.
 
-![ej2_2](https://user-images.githubusercontent.com/68448089/111000970-49f9e380-8383-11eb-8f82-2492ecc27830.png)
+![Example 2c](https://user-images.githubusercontent.com/68448089/110825241-21df8700-8294-11eb-89f8-221af489e13d.png)
 
-![ej2_3](https://user-images.githubusercontent.com/68448089/111000975-4a927a00-8383-11eb-94d9-38b94a37d710.png)
+Now, we get a list of results that can be obtained by combining the selected result in the previous step (**YGGYGH**) with the rest of our clones (in the clone list box).
 
-![ej2_4](https://user-images.githubusercontent.com/68448089/111000977-4a927a00-8383-11eb-8287-2d0482dd2e5a.png)
+![Example 2d](https://user-images.githubusercontent.com/68448089/110825247-2310b400-8294-11eb-898e-4e648a52f46f.png)
 
+Now, our desired result can be obtained with one caveat, there is a **50%** probability of getting the desired result **YGGYGY**. To be sure, I recommend performing the same experiment three times, simultaneously. If this is no possible, you can take your chances, collect your parents once the result clone reaches the _Crossbreed_ stage, and repeat the experiment again. Or you might be lucky and get the right combination in the first attempt.
 
-work in progress
+Now we proceed to conduct our experiment in [RUST](https://rust.facepunch.com/).
+
+As in the previous example, we plant the four clones (**1**, **2**, **3**, and **4**) that are the parents shown in the web application and wait until they reach the _Crossbreed_ stage.
+
+![Example 2e](https://user-images.githubusercontent.com/68448089/111000978-4b2b1080-8383-11eb-8538-3ecfcea702fc.png)
+
+Now we plant the clone **5** (any clone). Once it reaches the _Crossbreed_ stage, their genes should be **YGGYGH**.
+
+![Example 2f](https://user-images.githubusercontent.com/68448089/111000970-49f9e380-8383-11eb-8f82-2492ecc27830.png)
+
+Then we collect, when it is possible, the result clone **5** and use it as parents (**5** and **5**) in the next cross-bread, in combination with the parents **6** and **7**.
+
+![Example 2g](https://user-images.githubusercontent.com/68448089/111000975-4a927a00-8383-11eb-94d9-38b94a37d710.png)
+
+Now there is a 50% probability of getting the desired result **YGGYGY**. This means that roughly once each two cross-breads will produce the wrong combination. To be sure, as aforementioned, it is recommendable to perform the same experiment two o three times, simultaneously.
+
+![Example 2h](https://user-images.githubusercontent.com/68448089/111000977-4a927a00-8383-11eb-8287-2d0482dd2e5a.png)
 
 # Resources
 
