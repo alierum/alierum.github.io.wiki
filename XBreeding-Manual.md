@@ -116,7 +116,7 @@ Then we collect, when it is possible, the result clone **5** and use it as paren
 
 ![Example 2g](https://user-images.githubusercontent.com/68448089/111000975-4a927a00-8383-11eb-94d9-38b94a37d710.png)
 
-Now there is a 50% probability of getting the desired result **YGGYGY**. This means that roughly once each two cross-breads will produce the wrong combination. To be sure, as aforementioned, it is recommendable to perform the same experiment two o three times, simultaneously.
+Once the parents reach the _Crossbreed_ stage, we plant the clone **8** (any clone). When it reaches the _Crossbreed_ stage, there is a 50% probability of getting the desired result **YGGYGY**. This means that roughly once each two cross-breads will produce the wrong combination. To be sure, as aforementioned, it is recommendable to perform the same experiment two o three times, simultaneously.
 
 ![Example 2h](https://user-images.githubusercontent.com/68448089/111000977-4a927a00-8383-11eb-8287-2d0482dd2e5a.png)
 
