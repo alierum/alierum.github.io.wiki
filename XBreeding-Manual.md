@@ -27,7 +27,7 @@ The web application can be found at: <https://alierum.github.io>.
 
 The version 0.61.1 of XBreeding presents the following user interface.
 
-screenshot
+![gui](https://user-images.githubusercontent.com/68448089/111000846-1454fa80-8383-11eb-93ba-b7c99b5aa616.png)
 
 Usually you will be following these steps: 
 
@@ -48,7 +48,7 @@ Results are ordered according to the desired target, although some results could
 
 # From the app to the planter
 
-Now is time of making the actual crossbreeding experiment, in Rust, so watch you six. 
+Now is time of making the actual crossbreeding experiment, in [RUST](https://rust.facepunch.com/), so watch you six. 
 
 1. Select a large planter box, be sure that there are enough water on it (at least 4000 ml), and that there is a ceiling light above it (or there is not roof at all, sunlight takes longer because of night time, but it would work).
 2. Plant the four parent clones in each corner. 
@@ -64,11 +64,23 @@ Now is time of making the actual crossbreeding experiment, in Rust, so watch you
 
 ## Example 1
 
+The simplest example is after copying all the clones in the text box, we select the target **H=0**, **Y=3**, **G=3**, and click on the button **Calculate**.
+
 ![example1_1](https://user-images.githubusercontent.com/68448089/110825061-ee9cf800-8293-11eb-9d65-0f42a8ad62cf.png)
+
+After a while, we obtain the following list of results.
 
 ![example1_2](https://user-images.githubusercontent.com/68448089/110825187-12603e00-8294-11eb-8be4-4862e11c59d8.png)
 
-work in progress
+Since the first result (**YGGYGY**) corresponds to our desired target (**3 Ys** and **3 Gs**), we have finished with the web application and move on to perform the actual experiment in [RUST](https://rust.facepunch.com/).
+
+We plant the four clones (**1**, **2**, **3**, and **4**) that are the parents shown in the web application and wait until they reach the _Crossbreed_ stage.
+
+![ej1_1](https://user-images.githubusercontent.com/68448089/111000941-39e20400-8383-11eb-908c-c3315643b32d.png)
+
+Now it is time of planting the clone **5** which will be modified once it reaches the _Crossbreed_ stage. After that, its genes should be the same as the result clone calculated by the XBreeding web application.
+
+![ej1_2](https://user-images.githubusercontent.com/68448089/111000943-3a7a9a80-8383-11eb-8749-041803e152ce.png)
 
 ## Example 2
 
@@ -79,6 +91,15 @@ work in progress
 ![example2_3](https://user-images.githubusercontent.com/68448089/110825241-21df8700-8294-11eb-89f8-221af489e13d.png)
 
 ![example2_4](https://user-images.githubusercontent.com/68448089/110825247-2310b400-8294-11eb-898e-4e648a52f46f.png)
+
+![ej2_1](https://user-images.githubusercontent.com/68448089/111000978-4b2b1080-8383-11eb-8538-3ecfcea702fc.png)
+
+![ej2_2](https://user-images.githubusercontent.com/68448089/111000970-49f9e380-8383-11eb-8f82-2492ecc27830.png)
+
+![ej2_3](https://user-images.githubusercontent.com/68448089/111000975-4a927a00-8383-11eb-94d9-38b94a37d710.png)
+
+![ej2_4](https://user-images.githubusercontent.com/68448089/111000977-4a927a00-8383-11eb-8287-2d0482dd2e5a.png)
+
 
 work in progress
 
